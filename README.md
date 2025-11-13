@@ -38,51 +38,13 @@ AI-Future-Directions/
 ├── EdgeAI_Prototype/
 │   ├── Src/                 # Python source: training, conversion, demo
 │   └── Models/              # Trained models, .tflite files, metrics
-├── AI-IoT/                  # (Task 2) Yield prediction & simulations
-│   ├── src/
-│   └── docs/
-├── requirements.txt         # Optional: Python dependencies
+├── Task 2/                  # (Task 2) Yield prediction & simulations
+│   ├── Task.md/
 └── README.md
 ```
 
 ---
 
-## Quick setup
-
-Requirements
-- Python 3.8+
-- pip
-- Optional: Git, Docker, Raspberry Pi or other edge device for deployment
-
-Create and activate a virtual environment
-
-- macOS / Linux
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
-- Windows (Command Prompt)
-```cmd
-python -m venv venv
-venv\Scripts\activate
-```
-
-- Windows (PowerShell)
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-```
-
-Install dependencies (if present)
-```bash
-pip install -r requirements.txt
-```
-
-If requirements.txt is not present, typical packages used:
-```bash
-pip install tensorflow numpy pandas matplotlib scikit-learn tflite-runtime
-```
 
 ---
 
