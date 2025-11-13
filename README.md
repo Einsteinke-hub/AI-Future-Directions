@@ -83,9 +83,7 @@ Edge AI
 - Real‑time demo showing on‑device inference (webcam / simulated input)
 
 AI-IoT
-- Yield prediction model and evaluation results
 - Sensor data flow diagrams and documentation
-- Simple IoT sensor simulation and alerting demonstration
 
 ---
 
@@ -93,7 +91,6 @@ AI-IoT
 - [ ] Code organized into appropriate folders
 - [ ] Theoretical essays in Part1_Theoretical/
 - [ ] Working Edge AI prototype (training, conversion, demo)
-- [ ] Working AI‑IoT prototype (simulation, prediction, alerts)
 - [ ] Comprehensive README.md (this file)
 - [ ] Repository is public
 
@@ -103,7 +100,6 @@ AI-IoT
 - Lightweight CNN designs suitable for edge devices
 - TensorFlow Lite conversion and quantization for model optimization
 - Real‑time inference demo
-- AI‑powered crop yield prediction and IoT sensor network simulation
 - Clear diagrams and documentation for data flow and alert logic
 
 ---
