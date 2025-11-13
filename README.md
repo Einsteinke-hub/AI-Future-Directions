@@ -38,7 +38,7 @@ AI-Future-Directions/
 ├── EdgeAI_Prototype/
 │   ├── Src/                 # Python source: training, conversion, demo
 │   └── Models/              # Trained models, .tflite files, metrics
-├── Task 2/                  # (Task 2) Yield prediction & simulations
+├── Task 2/                  # (Task 2) Yield prediction
 │   ├── Task.md/
 └── README.md
 ```
